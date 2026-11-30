@@ -112,7 +112,7 @@ export default function AboutSection() {
               <div className="relative md:col-span-6">
                 <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-[#03050A]">
                   <img
-                    src="/images/neural-core.jpg"
+                    src={`${import.meta.env.BASE_URL}images/neural-core.jpg`}
                     alt="Biomechanical neural interface cortical mesh macro render"
                     loading="lazy"
                     decoding="async"

@@ -18,7 +18,7 @@ const CONSOLE_MODES = [
     headline: 'Photonic Cortical Mapping',
     summary:
       'Real-time bidirectional decoding transforms raw synaptic spikes into deterministic command vectors with sub-millisecond stability.',
-    image: '/images/neural-core.jpg',
+    image: `${import.meta.env.BASE_URL}images/neural-core.jpg`,
     imageAlt: 'Biomechanical neural cortex lattice visualization',
     telemetry: [
       { name: 'Signal-to-Noise', value: '48.6 dB' },
@@ -34,7 +34,7 @@ const CONSOLE_MODES = [
     headline: 'Articulated Carbon-Titanium Actuation',
     summary:
       'Precision gyroscopic joints and woven carbon-fiber tendons replicate natural human dexterity while multiplying sustained load capacity.',
-    image: '/images/cyber-chassis.jpg',
+    image: `${import.meta.env.BASE_URL}images/cyber-chassis.jpg`,
     imageAlt: 'Cybernetic forearm and articulated hand assembly',
     telemetry: [
       { name: 'Grip Precision', value: '0.02 mm' },
@@ -50,7 +50,7 @@ const CONSOLE_MODES = [
     headline: 'Air-Gapped Neuromorphic Co-Processing',
     summary:
       'Zero-latency edge inference predicts kinetic trajectories and harmonizes sensory streams without ever transmitting biometric data off-device.',
-    image: '/images/hero-cyborg.jpg',
+    image: `${import.meta.env.BASE_URL}images/hero-cyborg.jpg`,
     imageAlt: 'Humanoid cyborg cognitive profile render',
     telemetry: [
       { name: 'Edge Compute', value: '320 TOPS' },

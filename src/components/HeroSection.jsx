@@ -144,7 +144,7 @@ export default function HeroSection() {
             <div className="relative mx-auto aspect-[4/3.6] max-w-[600px] overflow-hidden rounded-3xl border border-white/10 bg-[#03050A]">
               {/* Primary Cyborg Render */}
               <img
-                src="/images/hero-cyborg.jpg"
+                src={`${import.meta.env.BASE_URL}images/hero-cyborg.jpg`}
                 alt="Next-generation humanoid cyborg with translucent optical neural circuitry"
                 loading="eager"
                 decoding="async"
